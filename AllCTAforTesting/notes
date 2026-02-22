@@ -1,0 +1,17 @@
+Notes
+-------
+Run this ONCE in Command Prompt:
+-----------------------------------
+start chrome.exe --user-data-dir="C:\ChromeAutomation" --profile-directory="Default"
+
+This opens a new, clean Chrome window.
+Go to https://web.whatsapp.com and login (so your session gets saved).
+Close Chrome manually.
+
+// ✅ Use a clean automation profile (not system profile)
+    options.addArguments("user-data-dir=C:\\ChromeAutomation");
+    options.addArguments("profile-directory=Default");
+
+    // ✅ Compatible arguments ONLY
+    options.addArguments("--disable-notifications");
+    options.addArguments("--start-maximized");
